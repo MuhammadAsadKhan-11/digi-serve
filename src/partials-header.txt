@@ -1,0 +1,81 @@
+﻿<div id="preloader">
+  <svg class="loader-mark"><use href="#logo"/></svg>
+  <div class="loader-bar"><span></span></div>
+  <div class="loader-text">DigiServe</div>
+</div>
+<div id="scroll-progress"></div>
+<div id="cursor-glow"></div>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="topbar-left">
+      <a href="mailto:asadkhans2310861@gmail.com"><svg><use href="#i-mail"/></svg>asadkhans2310861@gmail.com</a>
+      <a href="tel:+923258568691" class="hide-sm"><svg><use href="#i-phone"/></svg>+92 325 8568691</a>
+      <span class="hide-sm" style="display:inline-flex;align-items:center;gap:7px;"><svg style="width:14px;height:14px"><use href="#i-clock"/></svg>Mon â€“ Sat Â· 9:00 AM â€“ 9:00 PM (PKT)</span>
+    </div>
+    <div class="topbar-right">
+      <div class="topbar-social">
+        <a href="https://www.linkedin.com/in/muhammad-asad-khan-9a70243a3" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="https://github.com/MuhammadAsadKhan-11" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh"/></svg></a>
+        <a href="https://wa.me/923258568691" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav class="wrap nav">
+    <a href="index.html" class="brand" aria-label="DigiServe home">
+      <svg><use href="#logo"/></svg>
+      <span><span class="b1">Digi</span><span class="b2">Serve</span></span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="index.html#home" data-sec="home">Home</a></li>
+      <li><a href="index.html#about" data-sec="about">About</a></li>
+      <li class="has-drop">
+        <a href="index.html#services" data-sec="services">Services <svg class="chev"><use href="#i-chev"/></svg></a>
+        <div class="dropdown">
+          <a href="index.html#svc-web"><span class="dd-ico"><svg><use href="#i-code"/></svg></span><span><b>Web Development</b><small>Websites, eCommerce &amp; web apps</small></span></a>
+          <a href="index.html#svc-mobile"><span class="dd-ico"><svg><use href="#i-phone-app"/></svg></span><span><b>Mobile App Development</b><small>iOS, Android &amp; cross-platform</small></span></a>
+          <a href="index.html#svc-ai"><span class="dd-ico"><svg><use href="#i-cpu"/></svg></span><span><b>AI &amp; Automation</b><small>ML models, chatbots &amp; agents</small></span></a>
+          <a href="index.html#svc-uiux"><span class="dd-ico"><svg><use href="#i-layout"/></svg></span><span><b>UI/UX Design</b><small>Research, wireframes &amp; prototypes</small></span></a>
+          <a href="index.html#svc-saas"><span class="dd-ico"><svg><use href="#i-layers"/></svg></span><span><b>Custom Software &amp; SaaS</b><small>Dashboards, APIs &amp; platforms</small></span></a>
+          <a href="index.html#svc-security"><span class="dd-ico"><svg><use href="#i-shield"/></svg></span><span><b>Cybersecurity &amp; QA</b><small>Audits, testing &amp; hardening</small></span></a>
+          <a href="index.html#svc-marketing"><span class="dd-ico"><svg><use href="#i-trend"/></svg></span><span><b>Digital Marketing &amp; SEO</b><small>Rank, reach &amp; convert</small></span></a>
+          <a href="index.html#svc-brand"><span class="dd-ico"><svg><use href="#i-pen"/></svg></span><span><b>Branding &amp; Graphic Design</b><small>Logos, identity &amp; creatives</small></span></a>
+          <a href="index.html#svc-video"><span class="dd-ico"><svg><use href="#i-video"/></svg></span><span><b>AI Video &amp; Creative Media</b><small>Promos, reels &amp; ads</small></span></a>
+        </div>
+      </li>
+      <li><a href="index.html#work" data-sec="work">Portfolio</a></li>
+      <li><a href="index.html#process" data-sec="process">Process</a></li>
+      <li><a href="index.html#faq" data-sec="faq">FAQ</a></li>
+      <li><a href="contact.html" class="nav-contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary btn-sm">Get a Free Quote <svg><use href="#i-arrow"/></svg></a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<div class="overlay"></div>
+<aside class="mobile-menu" aria-label="Mobile menu">
+  <button class="hamburger open mm-close" aria-label="Close menu" style="display:flex"><span></span><span></span><span></span></button>
+  <a href="index.html#home">Home</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#services">Services</a>
+  <div class="sub">
+    <a href="index.html#svc-web">Web Development</a>
+    <a href="index.html#svc-mobile">Mobile Apps</a>
+    <a href="index.html#svc-ai">AI &amp; Automation</a>
+    <a href="index.html#svc-uiux">UI/UX Design</a>
+    <a href="index.html#svc-marketing">Digital Marketing</a>
+    <a href="index.html#svc-video">AI Video &amp; Media</a>
+  </div>
+  <a href="index.html#work">Portfolio</a>
+  <a href="index.html#process">Process</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="btn btn-primary">Get a Free Quote</a>
+</aside>
+
